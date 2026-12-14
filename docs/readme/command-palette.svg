@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">Morrow command palette opening</title>
+  <desc id="desc">A command palette springs open over a dimmed workspace, types a search for a new task, and cycles a highlight through its results.</desc>
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#23423d"/><stop offset="0.55" stop-color="#1a332f"/><stop offset="1" stop-color="#122622"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#f7ecd9"/>
+    </linearGradient>
+    <filter id="soft" x="-25%" y="-25%" width="150%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.38"/>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="420" rx="24"/></clipPath>
+    <clipPath id="typeClip"><rect x="392" y="112" width="0" height="44">
+      <animate attributeName="width" values="0;0;330;330;330;0" keyTimes="0;0.24;0.46;0.82;0.92;1" dur="10s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <style>
+      text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .ghost { font-size: 22px; font-weight: 650; fill: #9fd3bf; opacity: .55; }
+      .ghostS { font-size: 17px; fill: #cde9dd; opacity: .42; }
+      .query { font-size: 30px; font-weight: 600; fill: #263f3a; }
+      .row { font-size: 24px; font-weight: 600; fill: #334f49; }
+      .rowS { font-size: 17px; fill: #8a9a93; }
+      .key { font-size: 21px; font-weight: 700; fill: #fffaf0; }
+      .hint { font-size: 18px; fill: #cde9dd; letter-spacing: 1.6px; }
+      @keyframes open {
+        0%, 8% { opacity: 0; transform: translateY(26px) scale(.94); }
+        18%, 86% { opacity: 1; transform: translateY(0) scale(1); }
+        96%, 100% { opacity: 0; transform: translateY(18px) scale(.96); }
+      }
+      @keyframes caret { 0%, 45% { opacity: 1; } 50%, 95% { opacity: 0; } 100% { opacity: 1; } }
+      @keyframes caretMove {
+        0%, 24% { transform: translateX(0); }
+        46%, 92% { transform: translateX(338px); }
+        100% { transform: translateX(0); }
+      }
+      @keyframes hl1 { 0%, 44% { opacity: 0; } 50%, 62% { opacity: 1; } 68%, 100% { opacity: 0; } }
+      @keyframes hl2 { 0%, 62% { opacity: 0; } 68%, 80% { opacity: 1; } 86%, 100% { opacity: 0; } }
+      @keyframes keys { 0%, 6% { transform: translateY(0) scale(1); } 11% { transform: translateY(3px) scale(.96); } 18%, 100% { transform: translateY(0) scale(1); } }
+      @keyframes ring { 0% { opacity: .7; transform: scale(.6); } 22%, 100% { opacity: 0; transform: scale(1.9); } }
+      .palette { transform-origin: 600px 210px; animation: open 10s cubic-bezier(.2,.9,.25,1.15) infinite; }
+      .caret { animation: caret 1.1s steps(1) infinite; }
+      .caretMove { animation: caretMove 10s ease-in-out infinite; }
+      .hl1 { animation: hl1 10s ease-in-out infinite; }
+      .hl2 { animation: hl2 10s ease-in-out infinite; }
+      .keys { transform-origin: 600px 56px; animation: keys 10s ease-in-out infinite; }
+      .ring { transform-origin: 600px 56px; animation: ring 10s ease-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#room)"/>
+    <circle cx="1080" cy="20" r="170" fill="#ee725f" opacity="0.16"/>
+    <circle cx="80" cy="400" r="150" fill="#7fc8a9" opacity="0.14"/>
+    <!-- dimmed workspace behind -->
+    <g opacity="0.85">
+      <rect x="56" y="96" width="240" height="268" rx="18" fill="#ffffff" opacity="0.07"/>
+      <rect x="904" y="96" width="240" height="268" rx="18" fill="#ffffff" opacity="0.07"/>
+      <text class="ghost" x="84" y="140">Northstar Studio</text>
+      <text class="ghostS" x="84" y="172">Overview</text>
+      <text class="ghostS" x="84" y="204">My tasks</text>
+      <text class="ghostS" x="84" y="236">Projects</text>
+      <text class="ghostS" x="84" y="268">Calendar</text>
+      <text class="ghost" x="932" y="140">Activity</text>
+      <text class="ghostS" x="932" y="172">Maya commented</text>
+      <text class="ghostS" x="932" y="204">Jonah moved a card</text>
+      <text class="ghostS" x="932" y="236">Alina mentioned you</text>
+    </g>
+    <!-- key press -->
+    <circle class="ring" cx="600" cy="56" r="42" fill="none" stroke="#f4c58a" stroke-width="3"/>
+    <g class="keys">
+      <rect x="520" y="30" width="66" height="52" rx="12" fill="#2c5f58" stroke="#7fc8a9" stroke-width="2"/>
+      <text class="key" x="553" y="65" text-anchor="middle">⌘</text>
+      <rect x="598" y="30" width="66" height="52" rx="12" fill="#2c5f58" stroke="#7fc8a9" stroke-width="2"/>
+      <text class="key" x="631" y="65" text-anchor="middle">K</text>
+    </g>
+    <!-- palette -->
+    <g class="palette" filter="url(#soft)">
+      <rect x="330" y="102" width="540" height="262" rx="22" fill="url(#panel)"/>
+      <circle cx="372" cy="136" r="13" fill="none" stroke="#2c7a6e" stroke-width="4"/>
+      <path d="M382 146 l12 12" stroke="#2c7a6e" stroke-width="4" stroke-linecap="round"/>
+      <g clip-path="url(#typeClip)">
+        <text class="query" x="398" y="148">new task…</text>
+      </g>
+      <g class="caretMove"><rect class="caret" x="398" y="120" width="3" height="36" rx="1.5" fill="#ee725f"/></g>
+      <line x1="356" y1="176" x2="844" y2="176" stroke="#e3d5bd" stroke-width="2"/>
+      <rect class="hl1" x="352" y="190" width="496" height="52" rx="14" fill="#e6f2ea"/>
+      <rect class="hl2" x="352" y="250" width="496" height="52" rx="14" fill="#fde8e2"/>
+      <text x="380" y="224" font-size="24" fill="#2c7a6e">＋</text>
+      <text class="row" x="418" y="224">Create a new task</text>
+      <text class="rowS" x="790" y="224" text-anchor="end">N</text>
+      <text x="380" y="284" font-size="22" fill="#b84a38">▦</text>
+      <text class="row" x="418" y="284">Open Views &amp; Kanban</text>
+      <text class="rowS" x="790" y="284" text-anchor="end">↵</text>
+      <text x="380" y="338" font-size="22" fill="#8a6414">◐</text>
+      <text class="row" x="418" y="338">Switch theme</text>
+      <text class="rowS" x="790" y="338" text-anchor="end">esc</text>
+    </g>
+    <text class="hint" x="600" y="398" text-anchor="middle">⌘K ANYWHERE · N FOR A NEW TASK · ESC TO CLOSE</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="418" rx="23" fill="none" stroke="#7fc8a9" stroke-opacity="0.4" stroke-width="2"/>
+</svg>
