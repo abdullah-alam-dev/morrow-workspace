@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Morrow sunrise</title>
+  <desc id="desc">A calm sun rises over soft teal hills as the sky warms from dawn violet to cream and coral, for Morrow, a local-first workspace.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b3a55">
+        <animate attributeName="stop-color" values="#2b3a55;#5b6b8c;#a8c3bc;#fdf3e0;#fdf3e0;#5b6b8c;#2b3a55" keyTimes="0;0.18;0.36;0.52;0.78;0.92;1" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="0.55" stop-color="#7a7fa3">
+        <animate attributeName="stop-color" values="#7a7fa3;#c98a7d;#f2b880;#ffe3b3;#ffe3b3;#c98a7d;#7a7fa3" keyTimes="0;0.18;0.36;0.52;0.78;0.92;1" dur="14s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="1" stop-color="#e8956d">
+        <animate attributeName="stop-color" values="#e8956d;#ee725f;#f7c873;#fff3d6;#fff3d6;#ee725f;#e8956d" keyTimes="0;0.18;0.36;0.52;0.78;0.92;1" dur="14s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fff7dd" stop-opacity="0.95"/>
+      <stop offset="0.45" stop-color="#ffd98a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffd98a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hillBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3e7d74"/><stop offset="1" stop-color="#2c5f58"/>
+    </linearGradient>
+    <linearGradient id="hillFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f4d47"/><stop offset="1" stop-color="#14332f"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="0" y="0" width="1200" height="360" rx="24"/></clipPath>
+    <style>
+      .word { font-family: Georgia, 'Times New Roman', serif; font-size: 84px; font-weight: 700; fill: #fffaf0; letter-spacing: 2px; }
+      .tag { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 27px; fill: #fff3dd; letter-spacing: 0.4px; }
+      .sub { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 19px; fill: #ffe9c9; letter-spacing: 3.5px; }
+      .shadow { fill: #1c2b3a; opacity: 0.35; }
+      @keyframes rise { 0% { transform: translateY(118px); } 36% { transform: translateY(18px); } 52%, 78% { transform: translateY(0); } 92%, 100% { transform: translateY(118px); } }
+      @keyframes breathe { 0%,100% { transform: scale(1); opacity: .85; } 50% { transform: scale(1.14); opacity: 1; } }
+      @keyframes stars { 0%, 12% { opacity: .9; } 40%, 78% { opacity: 0; } 95%, 100% { opacity: .9; } }
+      @keyframes drift { from { transform: translateX(-30px); } to { transform: translateX(46px); } }
+      @keyframes bird { 0% { transform: translate(0,0); opacity: 0; } 18% { opacity: .85; } 55% { transform: translate(210px,-34px); opacity: .85; } 80%,100% { transform: translate(340px,-52px); opacity: 0; } }
+      @keyframes sway { 0%,100% { transform: rotate(-2.4deg); } 50% { transform: rotate(2.6deg); } }
+      .sunrise { animation: rise 14s ease-in-out infinite; }
+      .halo { transform-origin: 600px 232px; animation: breathe 7s ease-in-out infinite; }
+      .stars { animation: stars 14s ease-in-out infinite; }
+      .clouds { animation: drift 14s ease-in-out infinite alternate; }
+      .birds { animation: bird 14s ease-in-out infinite; }
+      .leaf { transform-origin: 600px 118px; animation: sway 5s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#sky)"/>
+    <g class="stars" fill="#fff7dd">
+      <circle cx="120" cy="52" r="2.4"/><circle cx="250" cy="34" r="1.8"/><circle cx="390" cy="66" r="2.1"/>
+      <circle cx="820" cy="42" r="2.3"/><circle cx="960" cy="70" r="1.7"/><circle cx="1080" cy="38" r="2.4"/>
+      <circle cx="70" cy="118" r="1.6"/><circle cx="1130" cy="122" r="1.8"/><circle cx="700" cy="30" r="1.6"/>
+    </g>
+    <g class="clouds" fill="#ffffff" opacity="0.28">
+      <ellipse cx="210" cy="96" rx="118" ry="20"/><ellipse cx="282" cy="82" rx="76" ry="17"/>
+      <ellipse cx="950" cy="112" rx="132" ry="21"/><ellipse cx="1030" cy="96" rx="80" ry="16"/>
+    </g>
+    <g class="sunrise">
+      <circle class="halo" cx="600" cy="232" r="168" fill="url(#glow)"/>
+      <circle cx="600" cy="232" r="62" fill="#fff3cf">
+        <animate attributeName="fill" values="#f7b267;#ffd98a;#fff3cf;#fff8e6;#fff8e6;#ffd98a;#f7b267" keyTimes="0;0.18;0.36;0.52;0.78;0.92;1" dur="14s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="600" cy="232" r="62" fill="none" stroke="#ffffff" stroke-opacity="0.65" stroke-width="2"/>
+    </g>
+    <g class="birds" fill="none" stroke="#274156" stroke-width="3" stroke-linecap="round">
+      <path d="M180 132 q12 -11 24 0 q12 -11 24 0"/>
+      <path d="M238 156 q9 -9 19 0 q10 -9 19 0"/>
+    </g>
+    <path d="M0 286 C 190 238, 340 300, 540 272 C 740 244, 900 298, 1200 258 L1200 360 L0 360 Z" fill="url(#hillBack)" opacity="0.92"/>
+    <path d="M0 322 C 220 282, 430 334, 660 308 C 880 284, 1020 330, 1200 306 L1200 360 L0 360 Z" fill="url(#hillFront)"/>
+    <g stroke="#8fd0b8" stroke-width="3" stroke-linecap="round" opacity="0.8">
+      <path d="M118 338 q4 -18 -4 -28"/><path d="M142 340 q8 -16 20 -22"/>
+      <path d="M1048 336 q4 -18 -4 -28"/><path d="M1074 338 q8 -16 20 -22"/>
+    </g>
+    <text class="word shadow" x="603" y="143" text-anchor="middle">morrow</text>
+    <text class="word" x="600" y="140" text-anchor="middle">morrow</text>
+    <g class="leaf">
+      <path d="M600 118 C 588 100, 590 84, 606 70 C 620 86, 618 104, 600 118 Z" fill="#7fc8a9"/>
+      <path d="M600 116 C 602 100, 604 86, 606 72" fill="none" stroke="#2c5f58" stroke-width="2.4" stroke-linecap="round"/>
+    </g>
+    <text class="tag" x="600" y="184" text-anchor="middle">Make space for the work that matters.</text>
+    <text class="sub" x="600" y="216" text-anchor="middle">TOMORROW MORNING, CALMLY ORGANIZED</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="358" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="2"/>
+</svg>
