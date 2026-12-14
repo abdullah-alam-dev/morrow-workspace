@@ -4,6 +4,8 @@
 
 ### Make space for the work that matters.
 
+<img src="docs/readme/hero-sunrise.svg" alt="Animated sunrise over teal hills — the sun rises as the sky warms from dawn violet to cream and coral above the word morrow" width="100%">
+
 **A calm, local-first command center where workspaces, projects, tasks, and conversation live in one quiet place — no sign-up wall, no API keys, no database to configure.**
 
 Open it, pick a demo profile, and drag *“Review homepage concepts”* across the Kanban board. Everything you touch is already alive.
@@ -20,6 +22,8 @@ Open it, pick a demo profile, and drag *“Review homepage concepts”* across t
 **6 app views · 3 project layouts · 40 typed Redux actions · 4 workspace roles · 30-step task undo · 0 backend, API keys, or setup**
 
 [First 60 seconds](#-your-first-60-seconds) · [Features](#-whats-inside) · [How it works](#-how-it-works) · [Quickstart](#-quickstart) · [Architecture](#-architecture) · [Honest limitations](#-honest-limitations) · [Roadmap](#-roadmap)
+
+<img src="docs/readme/kanban-flow.svg" alt="Animated Kanban board — task cards glide from To do to In progress to Done, ending with a green check" width="49%"> <img src="docs/readme/command-palette.svg" alt="Animated command palette — pressing Command-K opens the palette, types new task, and highlights the results" width="49%">
 
 </div>
 
